@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Animations */
+@keyframes gradient-slow {
+  0% { background-position: 0% 50% }
+  50% { background-position: 100% 50% }
+  100% { background-position: 0% 50% }
+}
+.animate-gradient-slow {
+  animation: gradient-slow 12s ease infinite;
+}
+
+@keyframes pulse-slow {
+  0%,100% { opacity: 0.4 }
+  50% { opacity: 1 }
+}
+.animate-pulse-slow {
+  animation: pulse-slow 6s cubic-bezier(0.4,0,0.6,1) infinite;
+}
